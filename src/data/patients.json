@@ -1,0 +1,103 @@
+[
+  {
+    "firstName": "Jean",
+    "lastName": "Dupont",
+    "gender": "M",
+    "phone": "97000001",
+    "bloodGroup": "A+",
+    "status": "En attente",
+    "roomId": 101,
+    "doctorId": "DR01"
+  },
+  {
+    "firstName": "Marie",
+    "lastName": "Kouassi",
+    "gender": "F",
+    "phone": "97000002",
+    "bloodGroup": "O+",
+    "status": "En attente",
+    "roomId": 102,
+    "doctorId": "DR02"
+  },
+  {
+    "firstName": "Paul",
+    "lastName": "Mensah",
+    "gender": "M",
+    "phone": "97000003",
+    "bloodGroup": "B+",
+    "status": "En attente",
+    "roomId": 103,
+    "doctorId": "DR01"
+  },
+  {
+    "firstName": "Awa",
+    "lastName": "Diallo",
+    "gender": "F",
+    "phone": "97000004",
+    "bloodGroup": "AB+",
+    "status": "En attente",
+    "roomId": null,
+    "doctorId": "--Aucun Médecin--"
+  },
+  {
+    "firstName": "Samuel",
+    "lastName": "Johnson",
+    "gender": "M",
+    "phone": "97000005",
+    "bloodGroup": "O-",
+    "status": "En attente",
+    "roomId": 104,
+    "doctorId": "DR03"
+  },
+  {
+    "firstName": "Fatou",
+    "lastName": "Traoré",
+    "gender": "F",
+    "phone": "97000006",
+    "bloodGroup": "A-",
+    "status": "En attente",
+    "roomId": 105,
+    "doctorId": "DR02"
+  },
+  {
+    "firstName": "Koffi",
+    "lastName": "Adjei",
+    "gender": "M",
+    "phone": "97000007",
+    "bloodGroup": "B-",
+    "status": "En attente",
+    "roomId": null,
+    "doctorId": "--Aucun Médecin--"
+  },
+  {
+    "firstName": "Nadia",
+    "lastName": "Benali",
+    "gender": "F",
+    "phone": "97000008",
+    "bloodGroup": "O+",
+    "status": "En attente",
+    "roomId": 106,
+    "doctorId": "DR01"
+  },
+  {
+    "firstName": "David",
+    "lastName": "Smith",
+    "gender": "M",
+    "phone": "97000009",
+    "bloodGroup": "A+",
+    "status": "En attente",
+    "roomId": 107,
+    "doctorId": "DR04"
+  },
+  {
+    "firstName": "Aminata",
+    "lastName": "Camara",
+    "gender": "F",
+    "phone": "97000010",
+    "bloodGroup": "AB-",
+    "status": "En attente",
+    "roomId": null,
+    "doctorId": "--Aucun Médecin--"
+  }
+]
+
