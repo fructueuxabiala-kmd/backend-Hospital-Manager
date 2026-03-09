@@ -1,5 +1,6 @@
 [
   {
+    "id": 1,
     "firstName": "Jean",
     "lastName": "Dupont",
     "gender": "M",
@@ -10,6 +11,7 @@
     "doctorId": "DR01"
   },
   {
+    "id": 2,
     "firstName": "Marie",
     "lastName": "Kouassi",
     "gender": "F",
@@ -20,6 +22,7 @@
     "doctorId": "DR02"
   },
   {
+    "id": 3,
     "firstName": "Paul",
     "lastName": "Mensah",
     "gender": "M",
@@ -30,6 +33,7 @@
     "doctorId": "DR01"
   },
   {
+    "id": 4,
     "firstName": "Awa",
     "lastName": "Diallo",
     "gender": "F",
@@ -40,6 +44,7 @@
     "doctorId": "--Aucun Médecin--"
   },
   {
+    "id": 5,
     "firstName": "Samuel",
     "lastName": "Johnson",
     "gender": "M",
@@ -50,6 +55,7 @@
     "doctorId": "DR03"
   },
   {
+    "id": 6,
     "firstName": "Fatou",
     "lastName": "Traoré",
     "gender": "F",
@@ -60,6 +66,7 @@
     "doctorId": "DR02"
   },
   {
+    "id": 7,
     "firstName": "Koffi",
     "lastName": "Adjei",
     "gender": "M",
@@ -70,6 +77,7 @@
     "doctorId": "--Aucun Médecin--"
   },
   {
+    "id": 8,
     "firstName": "Nadia",
     "lastName": "Benali",
     "gender": "F",
@@ -80,6 +88,7 @@
     "doctorId": "DR01"
   },
   {
+    "id": 9,
     "firstName": "David",
     "lastName": "Smith",
     "gender": "M",
@@ -90,6 +99,7 @@
     "doctorId": "DR04"
   },
   {
+    "id": 10,
     "firstName": "Aminata",
     "lastName": "Camara",
     "gender": "F",

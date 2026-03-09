@@ -15,6 +15,12 @@ app.get("/", (req,res)=> {
 })
 
 // je définie une route de base pour toutes les routes api
-app.get("/api", routes)
+app.use("/api", routes)
+
+app.use((req, res) => {
+  res.status(404).json({
+    message: "Route introuvable"
+  })
+})
 
 export default app
