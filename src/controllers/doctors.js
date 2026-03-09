@@ -86,6 +86,7 @@ export const removeDoctor = (req, res) => {
   }
 
   const filterDoctors = DOCTORS.filter((t) => t.id !== id);
+  
   updateJSON("doctors", filterDoctors);
 
   return res.status(200).json({ message: "Doctor supprimé avec succès" });

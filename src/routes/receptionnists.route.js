@@ -13,7 +13,7 @@ router.get("/getReceptionnists", filterReceptionnists)
 router.get("/:id", getReceptionnistById)
 
 // ajouter un doctor
-router.post("/addDoctor",addReceptionnist)
+router.post("/addReceptionnist",addReceptionnist)
 
 // supprimer un doctor
 router.delete("/:id", removeReceptionnist)

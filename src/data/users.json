@@ -1,35 +1,87 @@
- [
-      {
-        "id": 1,
-        "name": "Theodore Lima",
-        "email": "theodore@gmail.com",
-        "password": "1234",
-        "speciality": "Generaliste",
-        "phone": "123-456-789",
-        "available": true,
-        "service": "Cardiologue, Neurologie...",
-        "role": "doctor",
-        "image": "doctorImg"
-      },
-      {
-        "id": 2,
-        "name": "Kamal Abiala",
-        "email": "kamal@gmail.com",
-        "password": "1234",
-        "phone": "852-456-789",
-        "role": "admin",
-        "image": "adminImg",
-        "service": "Administration"
-      },
-      {
-        "id": 3,
-        "name": "Stella Smith",
-        "email": "renaud@gmail.com",
-        "password": "1234",
-        "phone": "123-456-789",
-        "role": "receptionnist",
-        "image": "receptionImg",
-        "service": "Acceuil général"
-      }
-
-    ]
+[
+  {
+    "id": 1,
+    "name": "Alice Dupont",
+    "email": "alice.dupont@clinique.fr",
+    "role": "receptionnist",
+    "password": "1234"
+  },
+  {
+    "id": 2,
+    "name": "Bruno Martin",
+    "email": "bruno.martin@clinique.fr",
+    "role": "receptionnist",
+    "password": "1234"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Sarah Martin",
+    "email": "sarah.martin@clinique.fr",
+    "role": "doctor",
+    "specialty": "Cardiologie",
+    "password": "1234"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Jean-Pierre Koffi",
+    "email": "jean.koffi@clinique.fr",
+    "role": "doctor",
+    "specialty": "Neurologie",
+    "password": "1234"
+  },
+  {
+    "id": 5,
+    "name": "John Doe",
+    "email": "john.doe@gmail.com",
+    "role": "patient",
+    "gender": "M",
+    "bloodGroup": "A+",
+    "status": "En attente",
+    "password": "1234"
+  },
+  {
+    "id": 6,
+    "name": "Marie Curie",
+    "email": "marie.curie@gmail.com",
+    "role": "patient",
+    "gender": "F",
+    "bloodGroup": "B+",
+    "status": "En attente",
+    "password": "1234"
+  },
+  {
+    "id": 7,
+    "name": "Clara Ahou",
+    "email": "clara.ahou@clinique.fr",
+    "role": "receptionnist",
+    "password": "1234"
+  },
+  {
+    "id": 8,
+    "name": "Paul Kouassi",
+    "email": "paul.kouassi@gmail.com",
+    "role": "patient",
+    "gender": "M",
+    "bloodGroup": "O-",
+    "status": "En attente",
+    "password": "1234"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Eva Mensah",
+    "email": "eva.mensah@clinique.fr",
+    "role": "doctor",
+    "specialty": "Pédiatrie",
+    "password": "1234"
+  },
+  {
+    "id": 10,
+    "name": "Kossi Mensah",
+    "email": "kossi.mensah@gmail.com",
+    "role": "patient",
+    "gender": "M",
+    "bloodGroup": "A-",
+    "status": "En attente",
+    "password": "1234"
+  }
+]

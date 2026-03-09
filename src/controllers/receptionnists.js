@@ -1,4 +1,4 @@
-import RECEPTIONNISTS from "../data/receptionnist.json" with { type: "json" };
+import RECEPTIONNISTS from "../data/receptionnists.json" with { type: "json" };
 import fs from "fs";
 
 function updateJSON(name, content) {
@@ -11,7 +11,7 @@ function updateJSON(name, content) {
 
 export const getAll = (req, res) => {
   console.log(RECEPTIONNISTS);
-  return res.status(200).json({ receptionnits: RECEPTIONNISTS });
+  return res.status(200).json({ receptionnists: RECEPTIONNISTS });
 };
 
 export const filterReceptionnists= (req, res) => {

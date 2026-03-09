@@ -1,0 +1,58 @@
+[
+  {
+    "id": 2,
+    "name": "Bruno Akpo",
+    "email": "bruno.akpo@example.com",
+    "age": 32,
+    "password": "1234",
+    "phone": "0698234567",
+    "role": "receptionnist",
+    "experience": 5,
+    "city": "Porto-Novo",
+    "specialty": "Accueil général",
+    "bio": "Spécialiste en gestion des rendez-vous",
+    "status": "disponible"
+  },
+  {
+    "id": 3,
+    "name": "Carine Tchibozo",
+    "email": "carine.tchibozo@example.com",
+    "age": 25,
+    "password": "1234",
+    "phone": "0698345678",
+    "role": "receptionnist",
+    "experience": 2,
+    "city": "Parakou",
+    "specialty": "Accueil général",
+    "bio": "Patiente et à l’écoute des patients",
+    "status": "disponible"
+  },
+  {
+    "id": 4,
+    "name": "David Koffi",
+    "email": "david.koffi@example.com",
+    "age": 30,
+    "password": "1234",
+    "phone": "0698456789",
+    "role": "receptionnist",
+    "experience": 4,
+    "city": "Abomey",
+    "specialty": "Accueil général",
+    "bio": "Organisé et rapide dans le traitement des dossiers",
+    "status": "disponible"
+  },
+  {
+    "id": 5,
+    "name": "Elodie Mensah",
+    "email": "elodie.mensah@example.com",
+    "age": 27,
+    "password": "1234",
+    "phone": "0698567890",
+    "role": "receptionnist",
+    "experience": 3,
+    "city": "Bohicon",
+    "specialty": "Accueil général",
+    "bio": "Souriante et professionnelle",
+    "status": "disponible"
+  }
+]

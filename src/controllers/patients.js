@@ -11,7 +11,7 @@ function updateJSON(name, content) {
 
 export const getAll = (req, res) => {
   console.log(PATIENTS);
-  return res.status(200).json({ PATIENTS: PATIENTS });
+  return res.status(200).json({ patients: PATIENTS });
 };
 
 export const filterPatients = (req, res) => {
